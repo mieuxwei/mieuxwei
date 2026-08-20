@@ -3,7 +3,7 @@
 I'm interested in **Artificial Intelligence, Data Science, and Machine Learning**, 
 with a focus on building practical AI applications and data-driven systems.
 
-🎓 National Taipei University of Technology  
+🎓 B.S. Candidate in Industrial Engineering and Management, National Taipei University of Technology
 🐍 Currently learning Python, Machine Learning, and Deep Learning  
 📊 Background in Data Analytics and UX Design  
 🤖 Interested in AI applications, data-driven decision making, and computer vision  
