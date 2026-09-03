@@ -1,6 +1,6 @@
 # Hi, I'm Xander 👋
 
-### AI & Data Science Project Builder | Artificial Intelligence Graduate-School Applicant
+### AI Research & Systems Builder | Artificial Intelligence Graduate-School Applicant
 
 我目前就讀於國立臺北科技大學工業工程與管理系，關注如何將人工智慧應用於可驗證、可重現且具明確使用邊界的實際問題。
 
@@ -18,11 +18,11 @@ I am a B.S. candidate in Industrial Engineering and Management at National Taipe
 - Intelligent Transportation and Urban Computing
 - Reproducible AI Systems, Data Engineering, and Model Deployment
 
-## 🚀 Featured Projects
+## 🚀 代表性 AI 研究與實作 | Selected AI Projects
 
 ### 📈 [Financial AI Assistant](https://github.com/mieuxwei/financial-ai-assistant)
 
-以台股歷史資料研究次一交易日的「相對波動異常」排序，而非預測股價漲跌或提供投資建議。專題結合時間序列驗證、金融 NLP、資料 lineage 與受控的公開 Demo。
+以台股歷史資料研究次一交易日的「相對波動異常」排序，而非預測股價漲跌或提供投資建議。此作品結合時間序列驗證、金融 NLP、資料 lineage 與受控的公開 Demo。
 
 - **Methods:** rolling-origin evaluation, fold-local preprocessing, Ridge, HistGradientBoosting, financial NLP
 - **Evidence:** 20,637 historical out-of-sample rows across seven outer periods; Ridge mean Spearman `0.1940`
@@ -31,7 +31,7 @@ I am a B.S. candidate in Industrial Engineering and Management at National Taipe
 
 ### 🅿️ [Cross-Domain Parking Occupancy Detection](https://github.com/mieuxwei/parking-occupancy-detection)
 
-針對已裁切的單一停車格影像進行 `EMPTY` / `OCCUPIED` 分類，研究 CNRPark+EXT 到 PKLot 的跨場域落差、轉移學習與模型穩健性；本專題不負責從完整停車場畫面定位車位。
+針對已裁切的單一停車格影像進行 `EMPTY` / `OCCUPIED` 分類，研究 CNRPark+EXT 到 PKLot 的跨場域落差、轉移學習與模型穩健性；此作品不負責從完整停車場畫面定位車位。
 
 - **Methods:** transfer learning, domain adaptation, grouped splits, error analysis, precommitted evaluation
 - **Evidence:** selected V2-A achieved occupied F1 `0.998912` on a separate 154,669-image fresh-final set
@@ -75,4 +75,3 @@ I am a B.S. candidate in Industrial Engineering and Management at National Taipe
 持續強化機器學習、生成式 AI 與可信任 AI 的研究能力，並申請人工智慧相關研究所，將現有實作經驗延伸為更嚴謹的研究問題。
 
 I am preparing for graduate study in artificial intelligence, with the goal of turning practical project experience into rigorous, reproducible research.
-
